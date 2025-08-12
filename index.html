@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>input validator</title>
+    </head>
+        <style>
+            input{
+                height: 40px;
+                width:200px;
+                border:1px solid black;
+                outline: none;
+                border-radius: 15px;
+                font-size: 16px;
+            }
+        </style>
+    <body>
+        <center>
+            <h1>Moblie Input Validator</h1>
+            <input type="tel"
+            id="mobile"
+            placeholder="enter the mobile number"
+            oninput="validatemobile(event.target.value)"
+            >
+        </center>
+        <script src="script.js"></script>
+    </body>
+</html>
